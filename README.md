@@ -6,7 +6,7 @@
 <p align="center"><b>Notes that grow with you.</b></p>
 <p align="center">
   <a href="https://neonamagashi.github.io/Perennial/">Website</a> ·
-  <a href="https://neonamagashi.github.io/Perennial/#join">Join closed testing</a> ·
+  <a href="https://neonamagashi.github.io/Perennial/#join">Get it on Google Play</a> ·
   <a href="https://github.com/neonamagashi/Perennial-App/releases/latest">Desktop download</a> ·
   <a href="https://neonamagashi.github.io/Perennial/#privacy">Privacy</a>
 </p>
@@ -25,17 +25,17 @@ Perennial is a calm, private home for your notes, grids and plans. Write somethi
 - **Optional AI helpers:** grammar fixes, tidy lists, summaries and text-to-event, off until you turn them on
 - **Everywhere:** Android, Windows, Mac and the web, with no ads and no tracking
 
-Perennial is in **closed testing on Google Play**. To join, follow the steps on the [website](https://neonamagashi.github.io/Perennial/#join).
+Perennial is **available on [Google Play](https://play.google.com/store/apps/details?id=com.neonamagashi.perennial)**.
 
 ## About this repo
 
 This repo is Perennial's landing page, served with GitHub Pages. It's a single `index.html` with no build step:
 
-- **Home:** what Perennial is, how to join the test, and the desktop download
+- **Home:** what Perennial is, the Google Play link with release notes, and the desktop download
 - **Privacy** and **Terms:** in-page tabs, linkable as `#privacy` and `#terms`
 - **Assets:** the icons, phone screenshots and desktop demo video are in `assets/`
 
-The button links (Google group, Play testing, web app and desktop download) are set in the `LINKS` block at the bottom of `index.html`.
+The button links (Google Play, Google group, Play testing, web app and desktop download) are set in the `LINKS` block at the bottom of `index.html`. After each Play release, update `playVersion` and `playNotes` there.
 
 ## Contact
 

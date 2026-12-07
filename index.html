@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#faf7f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1613" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Perennial — notes that grow with you">
-<meta property="og:description" content="A calm, private home for your notes, grids and plans. Now in closed testing.">
+<meta property="og:description" content="A calm, private home for your notes, grids and plans. Now on Google Play.">
 <meta property="og:image" content="assets/icon-512.png">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -149,16 +149,14 @@ section{padding:80px 0}
 .band blockquote{margin:0 auto;max-width:44rem;text-align:center;font:600 clamp(22px,3vw,30px)/1.4 var(--display);color:var(--ink)}
 .band blockquote span{color:var(--brown)}
 
-/* ===== Closed testing ===== */
+/* ===== Get the app ===== */
 .test{position:relative;overflow:hidden;border-radius:36px;padding:clamp(28px,5vw,56px);background:linear-gradient(135deg,var(--tint) 0%,var(--sage-tint) 100%);box-shadow:var(--shadow)}
 .test::after{content:"";position:absolute;right:-60px;bottom:-60px;width:280px;height:280px;background:url("assets/leaf.svg") center/contain no-repeat;opacity:.1;transform:rotate(-14deg)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:36px 0 30px;padding:0;list-style:none;counter-reset:s;position:relative;z-index:1}
-.steps li{counter-increment:s;background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:20px;padding:20px 20px 20px 66px;position:relative}
-.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--brown);color:var(--cream);font:800 16px var(--display)}
-@media (prefers-color-scheme:dark){.steps li::before{color:#2a1b10}}
-.steps b{display:block;font-family:var(--display);font-size:18px}
-.steps span{color:var(--muted);font-size:15px}
-.test .ctas{justify-content:flex-start;position:relative;z-index:1}
+.test .ctas{justify-content:flex-start;position:relative;z-index:1;margin-top:30px}
+.news{position:relative;z-index:1;margin-top:30px;max-width:40rem;background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:20px;padding:20px 24px}
+.news h3{font-size:18px}
+.news .ver{margin-top:2px}
+.news p{margin:12px 0 0;white-space:pre-line}
 .fine{color:var(--muted);font-size:14px;margin:18px 0 0;position:relative;z-index:1}
 
 /* ===== Desktop ===== */
@@ -229,7 +227,7 @@ footer a:hover{color:var(--brown)}
       <a href="#privacy" data-page="privacy">Privacy</a>
       <a href="#terms" data-page="terms">Terms</a>
     </nav>
-    <a class="btn primary small join-top" href="#join" data-link="testing">Join the test</a>
+    <a class="btn primary small join-top" href="#join">Get the app</a>
   </div>
 </header>
 
@@ -238,11 +236,11 @@ footer a:hover{color:var(--brown)}
 <div class="page" id="page-home">
   <div class="wrap hero">
     <div class="mark"><img src="assets/icon.svg" alt="Perennial logo"></div>
-    <div class="eyebrow"><span class="dot"></span>Now in closed testing on Android</div>
+    <div class="eyebrow"><span class="dot"></span>Now on Google Play</div>
     <h1>Notes that <em>grow</em> with you</h1>
     <p class="lede">Perennial is a calm, private home for your notes, grids and plans. Write it down once, and it's there on your phone, your computer and the web, quietly in sync.</p>
     <div class="ctas">
-      <a class="btn primary" href="#join"><span class="i">spa</span>Join closed testing</a>
+      <a class="btn primary" href="#join"><span class="i">spa</span>Get the Android app</a>
       <a class="btn ghost" href="#desktop"><span class="i">desktop_windows</span>Get the desktop app</a>
     </div>
     <ul class="focus">
@@ -283,20 +281,19 @@ footer a:hover{color:var(--brown)}
   <section id="join">
     <div class="wrap">
       <div class="test rv">
-        <div class="kicker">Closed testing</div>
+        <div class="kicker">Now on Google Play</div>
         <h2 class="sec-h">Help Perennial take root</h2>
-        <p class="sec-p">Perennial is in closed testing on Google Play. Join the group, opt in, and you'll get early builds and a direct line to shape what comes next.</p>
-        <ol class="steps">
-          <li><b>Join the group</b><span>Sign in with the Google account you use on your phone.</span></li>
-          <li><b>Opt in on Google Play</b><span>Open the testing link and tap "Become a tester".</span></li>
-          <li><b>Install &amp; explore</b><span>Download Perennial from Play and take the quick tour.</span></li>
-        </ol>
+        <p class="sec-p">Perennial is out now for Android. Free to download, with no ads and no tracking, and your notes stay in sync with the desktop and web apps. Needs Android 7.0 or newer.</p>
         <div class="ctas">
-          <a class="btn primary" data-link="group" target="_blank" rel="noopener"><span class="i">group_add</span>Join the Google group</a>
-          <a class="btn ghost" data-link="testing" target="_blank" rel="noopener"><span class="i">shop</span>Become a tester</a>
+          <a class="btn primary" data-link="play" target="_blank" rel="noopener"><span class="i">shop</span>Get it on Google Play</a>
           <a class="btn ghost" data-link="web" target="_blank" rel="noopener"><span class="i">language</span>Try it on the web</a>
         </div>
-        <p class="fine">The testing link only works after you've joined the group with the same Google account.</p>
+        <div class="news">
+          <h3>What's new</h3>
+          <span class="ver" data-text="playVersion"></span>
+          <p data-text="playNotes"></p>
+        </div>
+        <p class="fine">Want early builds? <a data-link="group" target="_blank" rel="noopener">Join the Google group</a>, then <a data-link="testing" target="_blank" rel="noopener">become a tester</a> with the same Google account.</p>
       </div>
     </div>
   </section>
@@ -314,7 +311,7 @@ footer a:hover{color:var(--brown)}
           <li><span class="i">sync</span>Pick up exactly where you left off on your phone</li>
         </ul>
         <a class="btn primary" data-link="download"><span class="i">download</span>Download for desktop</a>
-        <span class="ver"><span data-text="version"></span> · <a data-link="releases" target="_blank" rel="noopener">All versions &amp; release notes</a></span>
+        <span class="ver"><span data-text="version"></span> · <a data-link="releases" target="_blank" rel="noopener">More on GitHub</a></span>
       </div>
       <div class="window rv">
         <div class="bar"><i></i><i></i><i></i></div>
@@ -454,13 +451,17 @@ footer a:hover{color:var(--brown)}
 
 <script>
 // ===== Links: paste yours here; an empty one shows its button as "coming soon" =====
+// After each Play release, update playVersion and playNotes (\n starts a new line).
 const LINKS = {
+  play: "https://play.google.com/store/apps/details?id=com.neonamagashi.perennial",
+  playVersion: "Version 0.23.3 · Android · Dec 7, 2026",
+  playNotes: "Official release! *Improved stability\n\nFuture updates:\n- AI tools to aid with productivity and error mitigation\n- Low cost Premium subscription for Brainstorming, scanning, and project assistance",
   group: "https://groups.google.com/u/4/g/perennial-notes",
   testing: "https://play.google.com/apps/testing/com.neonamagashi.perennial",
   web: "https://voksnote.web.app",
   download: "https://github.com/neonamagashi/Perennial-App/releases/latest/download/Perennial-setup.zip",
-  releases: "https://github.com/neonamagashi/Perennial-App/releases/latest/download/Perennial-setup.zip",
-  version: "Version 0.23.0 · Windows"
+  releases: "https://github.com/neonamagashi",
+  version: "Version 0.23.3 · Windows"
 };
 
 document.querySelectorAll("[data-link]").forEach(a => {
